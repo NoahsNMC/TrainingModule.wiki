@@ -4,7 +4,11 @@ This document outlines the Training Module and includes quick start options whic
 
 Once you have [set up your development area](#set-up-development-area), you may wish to view and [follow the tutorial](https://github.com/NoahsNMC/TrainingModule/wiki/Getting-Started).  
 ## Table of Contents  
-[Quick Start](#quick-start)
+* [Quick Start](#quick-start)  
+* [Status](#status)  
+* [What's Included](whats-included)  
+* [Documentation](#documentation)  
+* [Creators](#creators)  
 ## Quick Start  
 Several quick start options are available:
 > You may choose to **download the _starter folder_**
@@ -21,7 +25,7 @@ OR
 ![](https://img.shields.io/twitter/url/https/github.com/NoahsNMC/TrainingModule.svg?style=social)
 
 ## What's Included  
-
+Within the download you'll find the following directories and files, logically grouping common assets and providing both compiled and minified variations. You'll see something like this:
 ## Documentation  
 
 ## Creators  
