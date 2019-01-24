@@ -2,7 +2,7 @@ Welcome to the Training Module! Within these wiki pages, you'll find everything 
 
 Keep in mind that any code that we use as a reference will look like this ```<p>Hello World!</p>```
 
-# Module Overview
+## Module Overview
 
 This training module will cover the basics of Bootstrap 4, SASS CSS Precompiler, and Google Firebase. Our focus is on using Bootstrap and SASS to enhance mobile/responsive web development and using Firebase to create a live website. Here is what to expect in this module: an introduction to Bootstrap, SASS, and Firebase, tutorials on how to use each, and a final project/assessment to test your knowledge of these technologies. There will also be live examples, sample code, and links to supplementary resources in the training. By the end of this module (given that you followed all of the steps) you will have your own live, custom website that was built with Bootstrap and SASS. 
 
