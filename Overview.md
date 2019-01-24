@@ -7,9 +7,9 @@ Once you have set up your development area, you may with to view and [follow the
 [Quick Start](#quick-start)
 ## Quick Start  
 Several quick start options are available:
-> You may choose to download that _starter folder_
+> You may choose to **download the _starter folder_**
 OR
-download the *latest release* and begin editing a pre-built solution.
+**download the latest release** and begin editing a pre-built solution.
 
 * _(Build a project yourself)_ [Download the starter folder](https://github.com/NoahsNMC/Student-DL) and [follow the instructions](https://github.com/NoahsNMC/TrainingModule/wiki/Getting-Started).
 * _(Modify an existing project)_ [Download the latest release](#).
