@@ -2,7 +2,7 @@ CIT280 | Training Module Overview
 
 This document outlines the Training Module and includes quick start options which may be used to create  demonstrates proper configuration of the development area.
 
-Once you have set up your development area, you may with to view and [follow the tutorial](https://github.com/NoahsNMC/TrainingModule/wiki/Getting-Started).  
+Once you have set up your development area, you may wish to view and [follow the tutorial](https://github.com/NoahsNMC/TrainingModule/wiki/Getting-Started).  
 ## Table of Contents  
 [Quick Start](#quick-start)
 ## Quick Start  
