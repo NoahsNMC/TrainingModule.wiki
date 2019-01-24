@@ -10,6 +10,12 @@ Several quick start options are available:
 
 * [Download the starter folder](https://github.com/NoahsNMC/Student-DL)
 ## Status  
+![](https://img.shields.io/github/issues/NoahsNMC/TrainingModule.svg)
+![](https://img.shields.io/github/forks/NoahsNMC/TrainingModule.svg)
+![](https://img.shields.io/github/stars/NoahsNMC/TrainingModule.svg)
+![](https://img.shields.io/github/license/NoahsNMC/TrainingModule.svg)
+![](https://img.shields.io/twitter/url/https/github.com/NoahsNMC/TrainingModule.svg?style=social)
+
 ## What's Included  
 ## Documentation  
 ## Creators
