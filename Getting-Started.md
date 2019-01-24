@@ -1,4 +1,4 @@
-CIT280 | Training Module Tutorial
+CIT280 | Training Module Overview
 
 This document demonstrates proper configuration of the development area. The **project overview may be viewed [here](https://github.com/NoahsNMC/TrainingModule/wiki/Home)**.  
 
@@ -8,7 +8,7 @@ Once you have set up your development area, you may with to view and **follow th
 ## Quick Start  
 Several quick start options are available:
 
-* [Download the starter folder](https://github.com/NoahsNMC/Student-DL)
+* [Download the starter folder](https://github.com/NoahsNMC/Student-DL) and [follow the instructions](https://github.com/NoahsNMC/TrainingModule/wiki/Getting Started).
 ## Status  
 ![](https://img.shields.io/github/issues/NoahsNMC/TrainingModule.svg)
 ![](https://img.shields.io/github/forks/NoahsNMC/TrainingModule.svg)
@@ -17,5 +17,12 @@ Several quick start options are available:
 ![](https://img.shields.io/twitter/url/https/github.com/NoahsNMC/TrainingModule.svg?style=social)
 
 ## What's Included  
+
 ## Documentation  
-## Creators
+
+## Creators  
+Cati  
+Noah  
+Richie  
+Scott  
+Connor
