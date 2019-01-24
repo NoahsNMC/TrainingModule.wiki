@@ -8,6 +8,12 @@ This training module will cover the basics of **Bootstrap 4, SASS CSS Precompile
 
 ## Introduction to Bootstrap
 
+Bootstrap is a front-end framework for building responsive and mobile websites. It contains precompiled style sheets with thousands of CSS styles for HTML elements. There are several ways to start using Bootstrap:
+1. Download the compiled CSS and JS files
+2. Download the source files
+3. Use Bootstrap's CDN
+4. Download Bootstrap through a Package Manager (e.g. NuGet, NPM)
+
 ## Introduction to SASS
 
 ## Introduction to Google Firebase
