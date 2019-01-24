@@ -1,1 +1,1 @@
-This is the getting started page
+This doc demonstrates proper configuration of the development area. The project overview may be viewed here
