@@ -1,1 +1,1 @@
-This doc demonstrates proper configuration of the development area. The project overview may be viewed here
+This document demonstrates proper configuration of the development area. The **project overview** may be viewed [here](https://github.com/NoahsNMC/TrainingModule/wiki/Home). 
