@@ -8,8 +8,8 @@ Once you have set up your development area, you may with to view and [follow the
 ## Quick Start  
 Several quick start options are available:
 
-* [Download the starter folder](https://github.com/NoahsNMC/Student-DL) and [follow the instructions](https://github.com/NoahsNMC/TrainingModule/wiki/Getting-Started).
-* [Download the latest release](#)
+* _(Build a project yourself)_ [Download the starter folder](https://github.com/NoahsNMC/Student-DL) and [follow the instructions](https://github.com/NoahsNMC/TrainingModule/wiki/Getting-Started).
+* _(Modify an existing project)_ [Download the latest release](#).
 ## Status  
 ![](https://img.shields.io/github/issues/NoahsNMC/TrainingModule.svg)
 ![](https://img.shields.io/github/forks/NoahsNMC/TrainingModule.svg)
