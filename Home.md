@@ -14,7 +14,7 @@ Bootstrap is a front-end framework for building responsive and mobile websites. 
 3. Use Bootstrap's CDN
 4. Download Bootstrap through a Package Manager (e.g. NuGet, NPM)
 
-Learn more about Bootstrap at <https://getbootstrap.com/docs/4.1/getting-started/introduction/>
+[Learn more about Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
 
 ## Introduction to SASS
 
