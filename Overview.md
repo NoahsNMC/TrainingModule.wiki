@@ -25,7 +25,43 @@ OR
 ![](https://img.shields.io/twitter/url/https/github.com/NoahsNMC/TrainingModule.svg?style=social)
 
 ## What's Included  
-Within the download you'll find the following directories and files, logically grouping common assets and providing both compiled and minified variations. You'll see something like this:
+Within the download you'll find the following directories and files, logically grouping common assets and providing both compiled and minified variations. You'll see something like this:  
+<pre>TrainingModule-master
+├── LICENSE
+├── README.md
+├── bootstrap
+│   ├── CNAME
+│   ├── CODE_OF_CONDUCT.md
+│   ├── Gemfile
+│   ├── Gemfile.lock
+│   ├── LICENSE
+│   ├── README.md
+│   ├── _config.yml
+│   ├── build
+│   ├── composer.json
+│   ├── dist
+│   │   ├── css
+│   │   └── js
+│   ├── js
+│   │   ├── dist
+│   │   ├── src
+│   │   └── tests
+│   ├── nuget
+│   │   ├── MyGet.ps1
+│   │   ├── bootstrap.nuspec
+│   │   └── bootstrap.sass.nuspec
+│   ├── package-lock.json
+│   ├── package.js
+│   ├── package.json
+│   ├── scss
+├── css
+│   ├── style.css
+│   └── style.css.map
+├── index.html
+├── our-theme
+└── scss
+
+    └── style.scss</pre>
 ## Documentation  
 
 ## Creators  
