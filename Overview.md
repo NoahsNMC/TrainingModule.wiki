@@ -65,8 +65,8 @@ Within the download you'll find the following directories and files, logically g
 ## Documentation  
 
 ## Creators  
-Cati Kujawski
-Noah Osterhout
-Richie Tarkowski
-Scott Peterson
-Connor Hansen
+Cati Kujawski  
+Noah Osterhout  
+Richie Tarkowski  
+Scott Peterson  
+Connor Hansen  
