@@ -38,5 +38,6 @@ Once you have access to Bootstrap in your project, applying the styles to your H
 [Learn more about Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
 
 ## Introduction to SASS
+SASS, which stands for Syntactically Awesome Stylesheets, is a CSS Preprocessor that adds several 
 
 ## Introduction to Google Firebase
