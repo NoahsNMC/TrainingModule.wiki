@@ -65,7 +65,7 @@ Within the download you'll find the following directories and files, logically g
 ## Documentation  
 
 ## Creators  
-[Cati Kujawski](https://github.com/kujawsc)  
+>[Cati Kujawski](https://github.com/kujawsc)  
 [Noah Osterhout](https://github.com/NoahFlowa)  
 [Richie Tarkowski](https://github.com/tarkowr)  
 [Scott Peterson]()  
