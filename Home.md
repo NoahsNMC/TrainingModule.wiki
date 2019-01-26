@@ -32,7 +32,8 @@ There are several ways to start using Bootstrap:
 3. Use Bootstrap's CDN
 4. Download Bootstrap through a Package Manager (e.g. NuGet, NPM)
 
-Once you have access to Bootstrap in your project...
+Once you have access to Bootstrap in your project, applying the styles to your HTML elements is as easy as  
+```<div class="jumbotron">This div has Bootstrap's Jumbotron styles!</div>```  
 
 [Learn more about Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
 
