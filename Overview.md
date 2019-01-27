@@ -62,7 +62,6 @@ Within the download you'll find the following directories and files, logically g
 └── scss
 
     └── style.scss</pre>
-## Documentation  
 
 ## Creators  
 >[Cati Kujawski](https://github.com/kujawsc)  
