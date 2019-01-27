@@ -1,4 +1,4 @@
-## Getting Started  
+## Table of Contents 
 Follow the instructions below to get up and running quickly.  
 * [The Development Area](#the-development-area)  
 * [Adding SCSS](#adding-scss)
