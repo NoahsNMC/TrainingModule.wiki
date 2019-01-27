@@ -15,7 +15,8 @@ Follow the instructions below to get up and running quickly.
 *  Create a folder named **.vscode** in the root of project.  
 *  Inside of the .vscode folder create a json file named **settings.json**.  
 *  Inside of the settings.json, paste the following key-value pairs:  
-<pre>{
+``` JSON
+{
      "liveSassCompile.settings.formats":[
         {
             "format": "expanded",
@@ -38,9 +39,23 @@ Follow the instructions below to get up and running quickly.
         "> 1%",
         "last 2 versions"
     ]
-}</pre>
+}
+```
 ### Adding Bootstrap
-* At the top of the styles.scss file, add the following line: <pre>@import "bootstrap-4.2.1/scss/bootstrap.scss";</pre>
+* At the top of the styles.scss file, add the following: 
+```HTML
+    <!-- Compiled CSS -->
+    <link rel="stylesheet" href="/css/styles.css" type="text/css" />
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+
+    <!-- Popper JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js" integrity="sha384-wHAiFfRlMFy6i5SRaxvfOCifBUQy1xHdJ/yoi7FRNXMRBu5WHdZYu1hA6ZOblgut" crossorigin="anonymous"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="/bootstrap-4.2.1/dist/js/bootstrap.min.js"></script>
+```
 ### Finishing Touches
 One more step before we can start building our site. Head back to index.html and add the following line inside of the `<head>` tag: 
 ```CSS
@@ -58,15 +73,23 @@ One more step before we can start building our site. Head back to index.html and
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Document</title> <!-- Replace this with your own page title -->
 
-    <!-- Stylesheets -->
+    <!-- Compiled CSS -->
     <link rel="stylesheet" href="/css/styles.css" type="text/css" />
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+
+    <!-- Popper JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js" integrity="sha384-wHAiFfRlMFy6i5SRaxvfOCifBUQy1xHdJ/yoi7FRNXMRBu5WHdZYu1hA6ZOblgut" crossorigin="anonymous"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="/bootstrap-4.2.1/dist/js/bootstrap.min.js"></script>
 
 </head>
 <body>
 
     <header>
         <!-- Add navbar here -->
-
     </header>
     
 
