@@ -42,7 +42,7 @@ Once you have access to Bootstrap in your project, applying the styles to your H
 ## Introduction to SASS
 **SASS**, which stands for Syntactically Awesome Stylesheets, is a CSS Preprocessor that enhances traditional CSS programming. It enabled developers to use several programming concepts in styling a website, such as variables, operators, imports, and more.
 
-To be clear, HTML files still need to ```<link>``` to a pure a CSS file because the browser cannot render SASS styles. Therefore, your SASS file(s) must be compiled into a CSS file. Then what's the purpose of SASS? Its purpose is to speed up CSS programming by making it easier on the developer.
+To be clear, HTML files still need to ```<link>``` to a pure a CSS file because the browser cannot render SASS styles. Therefore, your SASS file(s) must be compiled into a CSS file. Then what's the purpose of SASS? It is meant to speed up CSS programming with features that make development easier.
 
 Here is a brief example of SASS variables and operators:
 ```SCSS
@@ -58,3 +58,6 @@ body{
 [Learn more about SASS](https://sass-lang.com/guide)
 
 ## Introduction to Google Firebase
+**Google Firebase** is a free platform for web application development. It provides users with a database, hosting, authentication, and several other features.
+
+[Learn more about Google Firebase](https://firebase.google.com/)
