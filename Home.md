@@ -1,7 +1,7 @@
 **Welcome** to the Training Module! Within these wiki pages, you'll find everything that you need to get started with our training on Bootstrap, SASS, and Google Firebase.  
 
 Before we start, keep these few things in mind:
-1. Any code that we use as a reference will look like this ```<p>Hello World!</p>```
+1. Any code that we use as a reference will look like this `<p>Hello World!</p>`
 2. To use Google Firebase, you will need a Google Account.
 3. This course assumes you already have a basic understanding of Web Development (HTML, CSS, ect.)
 
@@ -45,7 +45,7 @@ Once you have access to Bootstrap in your project, applying the styles to your H
 To be clear, HTML files still need to ```<link>``` to a pure a CSS file because the browser cannot render SASS styles. Therefore, your SASS file(s) must be compiled into a CSS file. Then what's the purpose of SASS? Its purpose is to speed up CSS programming by making it easier on the developer.
 
 Here is a brief example of SASS variables and operators:
-```sass
+```scss
 $color: #eee;
 $margin: 1024/2;
 
