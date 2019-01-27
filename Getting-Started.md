@@ -44,12 +44,12 @@ Follow the instructions below to get up and running quickly.
 }
 ```
 ### Adding Bootstrap
-* At the top of the styles.scss file, add the following: 
+* At the top of the **styles.scss** file, add the following: 
 ```CSS
     @import "/bootstrap-4.2.1/scss/bootstrap.scss";
 ```
 ### Finishing Touches
-One more step before we can start building our site. In index.html add the following in the `<head>` tag: 
+One more step before we can start building our site. In **index.html** add the following in the `<head>` tag: 
 ```HTML
     <!-- Compiled CSS -->
     <link rel="stylesheet" href="/css/styles.css" type="text/css" />
@@ -65,7 +65,7 @@ One more step before we can start building our site. In index.html add the follo
 ```
 **NOTE** We are linking the css file (not the scss file) which will be generated after compiling our scss.  
 
-**After completing the steps above, you're index.html should look something like this**
+**After completing the steps above, your index.html should look something like this**
 ```HTML
 <!DOCTYPE html>
 <html lang="en">
