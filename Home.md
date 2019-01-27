@@ -33,7 +33,7 @@ There are several ways to start using Bootstrap:
 4. Download Bootstrap through a Package Manager (e.g. NuGet, NPM)
 
 Once you have access to Bootstrap in your project, applying the styles to your HTML elements is as easy as
-```html 
+```HTML 
 <div class="jumbotron">This div has Bootstrap's Jumbotron styles!</div>
 ```  
 
@@ -45,7 +45,7 @@ Once you have access to Bootstrap in your project, applying the styles to your H
 To be clear, HTML files still need to ```<link>``` to a pure a CSS file because the browser cannot render SASS styles. Therefore, your SASS file(s) must be compiled into a CSS file. Then what's the purpose of SASS? Its purpose is to speed up CSS programming by making it easier on the developer.
 
 Here is a brief example of SASS variables and operators:
-```scss
+```SCSS
 $color: #eee;
 $margin: 1024/2;
 
