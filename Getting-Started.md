@@ -7,7 +7,7 @@ Follow the instructions below to get up and running quickly.
 * [Viewing the website](#viewing-the-website)  
 * [Adding Content](#adding-content)
 ### The Development Area
-* Download the Starter Folder
+* [Download the Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter)
 * Open Visual Studio Code ([Click Here](https://code.visualstudio.com/) to download)
 * From the toolbar, navigate to **File > Open > _(Starter Folder)_**
 
@@ -45,6 +45,11 @@ Follow the instructions below to get up and running quickly.
 ```
 ### Adding Bootstrap
 * At the top of the styles.scss file, add the following: 
+```CSS
+    @import "/bootstrap-4.2.1/scss/bootstrap.scss";
+```
+### Finishing Touches
+One more step before we can start building our site. In index.html add the following in the `<head>` tag: 
 ```HTML
     <!-- Compiled CSS -->
     <link rel="stylesheet" href="/css/styles.css" type="text/css" />
@@ -58,12 +63,7 @@ Follow the instructions below to get up and running quickly.
     <!-- Bootstrap JS -->
     <script src="/bootstrap-4.2.1/dist/js/bootstrap.min.js"></script>
 ```
-### Finishing Touches
-One more step before we can start building our site. Head back to index.html and add the following line inside of the `<head>` tag: 
-```CSS
-<link rel="stylesheet" href="/css/styles.css" type="text/css" />
-```  
-**NOTE** We are linking the css file (not the scss file) which was generated after compiling our scss.  
+**NOTE** We are linking the css file (not the scss file) which will be generated after compiling our scss.  
 
 **After completing the steps above, you're index.html should look something like this**
 ```HTML
