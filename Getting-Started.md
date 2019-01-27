@@ -1,7 +1,9 @@
 ## Getting Started  
 Follow the instructions below to get up and running quickly.  
-*  [The Development Area](#the-development-area)  
-*  [Adding SCSS](#adding-scss)
+* [The Development Area](#the-development-area)  
+* [Adding SCSS](#adding-scss)
+* [Adding Bootstrap](#adding-bootstrap)
+* [Finishing Touches](#finishing-touches)
 ### The Development Area
 * Download the Starter Folder
 * Open Visual Studio Code ([Click Here](https://code.visualstudio.com/) to download.)
@@ -39,3 +41,46 @@ Follow the instructions below to get up and running quickly.
 }</pre>
 ### Adding Bootstrap
 * At the top of the styles.scss file, add the following line: <pre>@import "bootstrap-4.2.1/scss/bootstrap.scss";</pre>
+### Finishing Touches
+One more step before we can start building our site. Head back to index.html and add the following line inside of the `<head>` tag: 
+```CSS
+<link rel="stylesheet" href="/css/styles.css" type="text/css" />
+```  
+**NOTE** We are linking the css file (not the scss file) which was generated after compiling our scss.  
+
+**After completing the steps above, you're index.html should look something like this**
+```HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title> <!-- Replace this with your own page title -->
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/css/styles.css" type="text/css" />
+
+</head>
+<body>
+
+    <header>
+        <!-- Add navbar here -->
+
+    </header>
+    
+
+    <main>
+        <!-- Main page content here -->
+
+    </main>
+
+
+    <footer>
+        <!-- Footer content -->
+        
+    </footer>
+    
+</body>
+</html>
+```
