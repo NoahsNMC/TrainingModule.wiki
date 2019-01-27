@@ -1,4 +1,4 @@
-Welcome to the Training Module! Within these wiki pages, you'll find everything that you need to get started with our training on Bootstrap, SASS, and Google Firebase.  
+> Welcome to the Training Module! Within these wiki pages, you'll find everything that you need to get started with our training on Bootstrap, SASS, and Google Firebase.  
 
 Before we start, keep these few things in mind:
 1. Any code that we use as a reference will look like this ```<p>Hello World!</p>```
@@ -24,7 +24,7 @@ We also include live examples, sample code, and links to supplementary resources
 
 ## Introduction to Bootstrap
 
-Bootstrap is a front-end framework for building responsive and mobile websites. It contains precompiled style sheets with thousands of CSS styles for HTML elements. 
+Bootstrap is a front-end framework for building responsive and mobile websites. It contains precompiled style sheets with thousands of CSS styles for HTML elements.
 
 There are several ways to start using Bootstrap:
 1. Download the compiled CSS and JS files
