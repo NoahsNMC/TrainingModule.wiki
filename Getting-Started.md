@@ -6,7 +6,7 @@ Follow the instructions below to get up and running quickly.
 * [Finishing Touches](#finishing-touches)
 ### The Development Area
 * Download the Starter Folder
-* Open Visual Studio Code ([Click Here](https://code.visualstudio.com/) to download.)
+* Open Visual Studio Code ([Click Here](https://code.visualstudio.com/) to download)
 * From the toolbar, navigate to **File > Open > _(Starter Folder)_**
 
 > After downloading and opening the starter folder in visual studio, we can begin installing extensions which we will use to compile our SCSS and preview our site.
