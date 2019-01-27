@@ -5,7 +5,9 @@ Follow the instructions below to get up and running quickly.
 * [Adding Bootstrap](#adding-bootstrap)
 * [Finishing Touches](#finishing-touches)  
 * [Viewing the website](#viewing-the-website)  
-* [Adding Content](#adding-content)
+* [Adding Content](#adding-content)  
+* [Hosting](#hosting)  
+* [Deployment](#deployment)
 ### The Development Area
 * [Download the Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter)
 * Open Visual Studio Code ([Click Here](https://code.visualstudio.com/) to download)
@@ -44,12 +46,12 @@ Follow the instructions below to get up and running quickly.
 }
 ```
 ### Adding Bootstrap
-* At the top of **styles.scss**, add the following: 
+* At the top of the **styles.scss** file, add the following: 
 ```CSS
     @import "/bootstrap-4.2.1/scss/bootstrap.scss";
 ```
 ### Finishing Touches
-One more step before we can start building our site. In **index.html**, add the following in the `<head>` tag: 
+One more step before we can start building our site. In **index.html** add the following in the `<head>` tag: 
 ```HTML
     <!-- Compiled CSS -->
     <link rel="stylesheet" href="/css/styles.css" type="text/css" />
@@ -113,3 +115,7 @@ One more step before we can start building our site. In **index.html**, add the 
 In the blue bar at the bottom of the editor window, click **Watch Sass**. Then, click **Go Live**. Your default browser should open a window on localhost and display the website.  
 
 ### Adding Content  
+
+### Hosting  
+
+### Deployment  
