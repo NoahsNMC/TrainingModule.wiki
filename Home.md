@@ -1,4 +1,4 @@
-> Welcome to the Training Module! Within these wiki pages, you'll find everything that you need to get started with our training on Bootstrap, SASS, and Google Firebase.  
+**Welcome** to the Training Module! Within these wiki pages, you'll find everything that you need to get started with our training on Bootstrap, SASS, and Google Firebase.  
 
 Before we start, keep these few things in mind:
 1. Any code that we use as a reference will look like this ```<p>Hello World!</p>```
@@ -24,7 +24,7 @@ We also include live examples, sample code, and links to supplementary resources
 
 ## Introduction to Bootstrap
 
-Bootstrap is a front-end framework for building responsive and mobile websites. It contains precompiled style sheets with thousands of CSS styles for HTML elements.
+**Bootstrap** is a front-end framework for building **responsive** and **mobile** websites. It contains precompiled style sheets with thousands of CSS styles for HTML elements.
 
 There are several ways to start using Bootstrap:
 1. Download the compiled CSS and JS files
@@ -32,12 +32,29 @@ There are several ways to start using Bootstrap:
 3. Use Bootstrap's CDN
 4. Download Bootstrap through a Package Manager (e.g. NuGet, NPM)
 
-Once you have access to Bootstrap in your project, applying the styles to your HTML elements is as easy as  
-```<div class="jumbotron">This div has Bootstrap's Jumbotron styles!</div>```  
+Once you have access to Bootstrap in your project, applying the styles to your HTML elements is as easy as
+```html 
+<div class="jumbotron">This div has Bootstrap's Jumbotron styles!</div>
+```  
 
 [Learn more about Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
 
 ## Introduction to SASS
-SASS, which stands for Syntactically Awesome Stylesheets, is a CSS Preprocessor that adds several 
+**SASS**, which stands for Syntactically Awesome Stylesheets, is a CSS Preprocessor that enhances traditional CSS programming. It enabled developers to use several programming concepts in styling a website, such as variables, operators, imports, and more.
+
+To be clear, HTML files still need to ```<link>``` to a pure a CSS file because the browser cannot render SASS styles. Therefore, your SASS file(s) must be compiled into a CSS file. Then what's the purpose of SASS? Its purpose is to speed up CSS programming by making it easier on the developer.
+
+Here is a brief example of SASS variables and operators:
+```sass
+$color: #eee;
+$margin: 1024/2;
+
+body{
+    color: $color;
+    margin: $margin;
+}
+```
+
+[Learn more about SASS](https://sass-lang.com/guide)
 
 ## Introduction to Google Firebase
