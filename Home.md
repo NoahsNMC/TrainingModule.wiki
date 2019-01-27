@@ -68,4 +68,4 @@ In order to start using Firebase, you'll need a Google Account, but other than t
 ## What's Next?
 You've reach the end of the Home page! In this page, we gave a brief overview of our Training Module and introduced three technologies: Bootstrap, SASS, and Google Firebase. 
 
-**So what's next**? Actually &mdash; it's up to you.
+**So what's next**? Actually &mdash; it's up to you. If you have some questions, [visit our FAQ page](). On the other hand, if you want to walk through our tutorial on how to [Get Started](), you could do that as well. Feel free to look at any other pages that we have by using the navigation panel on the right side of this page.
