@@ -3,7 +3,8 @@ Follow the instructions below to get up and running quickly.
 * [The Development Area](#the-development-area)  
 * [Adding SCSS](#adding-scss)
 * [Adding Bootstrap](#adding-bootstrap)
-* [Finishing Touches](#finishing-touches)
+* [Finishing Touches](#finishing-touches)  
+* [Viewing the website](#viewing-the-website)
 ### The Development Area
 * Download the Starter Folder
 * Open Visual Studio Code ([Click Here](https://code.visualstudio.com/) to download)
@@ -11,7 +12,7 @@ Follow the instructions below to get up and running quickly.
 
 > After downloading and opening the starter folder in visual studio, we can begin installing extensions which we will use to compile our SCSS and preview our site.
 ### Adding SCSS  
-*  Open VSCode Editor and Press **Ctrl+P** **(Command+P on Mac)**, type **ext install live-sass**. This will also install the _Live Preview_ dependency extension.  
+*  Open VSCode Editor and Press **Ctrl+P** **(Command+P on Mac)**, type **ext install live-sass**. Then, in the left sidebar, click on the **install** button next to the extension. This will also install the _Live Preview_ dependency extension which we will use to preview our site in a browser.  
 *  Create a folder named **.vscode** in the root of project.  
 *  Inside of the .vscode folder create a json file named **settings.json**.  
 *  Inside of the settings.json, paste the following key-value pairs:  
@@ -106,4 +107,8 @@ One more step before we can start building our site. Head back to index.html and
     
 </body>
 </html>
-```
+```  
+### Viewing the Website  
+In the blue bar at the bottom of the editor window, click **Watch Sass**. Then, click **Go Live**. Your default browser should open a window on localhost and display the website.  
+
+### Adding Content  
