@@ -4,7 +4,8 @@ Follow the instructions below to get up and running quickly.
 * [Adding SCSS](#adding-scss)
 * [Adding Bootstrap](#adding-bootstrap)
 * [Finishing Touches](#finishing-touches)  
-* [Viewing the website](#viewing-the-website)
+* [Viewing the website](#viewing-the-website)  
+* [Adding Content](#adding-content)
 ### The Development Area
 * Download the Starter Folder
 * Open Visual Studio Code ([Click Here](https://code.visualstudio.com/) to download)
