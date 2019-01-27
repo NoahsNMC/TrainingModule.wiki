@@ -10,6 +10,7 @@ Before we start, keep these few things in mind:
 * [Introduction to Bootstrap](#introduction-to-bootstrap)
 * [Introduction to SASS](#introduction-to-sass)
 * [Introduction to Google Firebase](#introduction-to-google-firebase)
+* [What's Next?](#whats-next)
 
 ## Module Overview
 
@@ -58,6 +59,13 @@ body{
 [Learn more about SASS](https://sass-lang.com/guide)
 
 ## Introduction to Google Firebase
-**Google Firebase** is a free platform for web application development. It provides users with a database, hosting, authentication, and several other features.
+**Google Firebase** is a free platform for web application development. It provides users with a database, hosting, authentication, file storage, and several other features.
+
+In order to start using Firebase, you'll need a Google Account, but other than that, it is free to use! To deploy your website, all you'll need to do is run a couple commands, but we will discuss that and walk you through it at a later point in this tutorial.
 
 [Learn more about Google Firebase](https://firebase.google.com/)
+
+## What's Next?
+You've reach the end of the Home page! In this page, we gave a brief overview of our Training Module and introduced three technologies: Bootstrap, SASS, and Google Firebase. 
+
+**So what's next**? Actually &mdash; it's up to you.
