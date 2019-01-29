@@ -1,5 +1,6 @@
 ## Table of Contents 
 Follow the instructions below to get up and running quickly.  
+* [What's Included](#whats-included)
 * [The Development Area](#the-development-area)  
 * [Adding SCSS](#adding-scss)
 * [Adding Bootstrap](#adding-bootstrap)
@@ -7,7 +8,45 @@ Follow the instructions below to get up and running quickly.
 * [Viewing the website](#viewing-the-website)  
 * [Adding Content](#adding-content)  
 * [Hosting](#hosting)  
-* [Deployment](#deployment)
+* [Deployment](#deployment)  
+### What's Included  
+Within the [Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter) you'll find the following directories and files, logically grouping common assets and providing both compiled and minified variations. You'll see something like this:  
+<pre>TrainingModule-master
+├── LICENSE
+├── README.md
+├── bootstrap
+│   ├── CNAME
+│   ├── CODE_OF_CONDUCT.md
+│   ├── Gemfile
+│   ├── Gemfile.lock
+│   ├── LICENSE
+│   ├── README.md
+│   ├── _config.yml
+│   ├── build
+│   ├── composer.json
+│   ├── dist
+│   │   ├── css
+│   │   └── js
+│   ├── js
+│   │   ├── dist
+│   │   ├── src
+│   │   └── tests
+│   ├── nuget
+│   │   ├── MyGet.ps1
+│   │   ├── bootstrap.nuspec
+│   │   └── bootstrap.sass.nuspec
+│   ├── package-lock.json
+│   ├── package.js
+│   ├── package.json
+│   ├── scss
+├── css
+│   ├── style.css
+│   └── style.css.map
+├── index.html
+├── our-theme
+└── scss
+
+    └── style.scss</pre> 
 ### The Development Area
 * [Download the Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter)
 * Open Visual Studio Code ([Click Here](https://code.visualstudio.com/) to download)
