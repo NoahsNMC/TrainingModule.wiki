@@ -17,6 +17,7 @@ Before we start, keep these few things in mind:
 * [Introduction to SASS](#introduction-to-sass)
 * [Introduction to Google Firebase](#introduction-to-google-firebase)
 * [What's Next?](#whats-next)
+* [Creators](#creators)
 
 ## Module Overview
 
@@ -74,4 +75,12 @@ In order to start using Firebase, you'll need a Google Account, but other than t
 ## What's Next?
 You've reach the end of the Home page! In this page, we gave a brief overview of our Training Module and introduced three technologies: Bootstrap, SASS, and Google Firebase. 
 
-**So what's next**? Actually &mdash; it's up to you. If you have questions, visit our [FAQ page](https://github.com/NoahsNMC/TrainingModule/wiki/FAQ). On the other hand, if you want to walk through our tutorial on how to [Get Started](https://github.com/NoahsNMC/TrainingModule/wiki/Getting-Started), you could do that as well. Feel free to look at any other pages that we have by using the navigation panel on the right side of this page.
+**So what's next**? Actually &mdash; it's up to you. If you have questions, visit our [FAQ page](https://github.com/NoahsNMC/TrainingModule/wiki/FAQ). On the other hand, if you want to walk through our tutorial on how to [Get Started](https://github.com/NoahsNMC/TrainingModule/wiki/Getting-Started), you could do that as well.
+
+## Creators  
+This Training Module was created by:  
+>[Cati Kujawski](https://github.com/kujawsc)  
+[Noah Osterhout](https://github.com/NoahFlowa)  
+[Richie Tarkowski](https://github.com/tarkowr)  
+[Scott Peterson]()  
+[Connor Hansen](https://github.com/hansenconnor)  
