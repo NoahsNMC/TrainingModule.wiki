@@ -84,5 +84,5 @@ This Training Module was created by:
 >[Cati Kujawski](https://github.com/kujawsc)  
 [Noah Osterhout](https://github.com/NoahFlowa)  
 [Richie Tarkowski](https://github.com/tarkowr)  
-[Scott Peterson]()  
+[Scott Peterson](https://github.com/peter610)  
 [Connor Hansen](https://github.com/hansenconnor)  
