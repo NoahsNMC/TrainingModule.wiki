@@ -17,12 +17,6 @@ OR
 
 * _(Build a project yourself)_ [Follow the instructions](https://github.com/NoahsNMC/TrainingModule/wiki/Getting-Started).
 * _(Modify an existing project)_ [Download the latest release](#).
-## Status  
-![](https://img.shields.io/github/issues/NoahsNMC/TrainingModule.svg)
-![](https://img.shields.io/github/forks/NoahsNMC/TrainingModule.svg)
-![](https://img.shields.io/github/stars/NoahsNMC/TrainingModule.svg)
-![](https://img.shields.io/github/license/NoahsNMC/TrainingModule.svg)
-![](https://img.shields.io/twitter/url/https/github.com/NoahsNMC/TrainingModule.svg?style=social)
 
 ## What's Included  
 Within the download you'll find the following directories and files, logically grouping common assets and providing both compiled and minified variations. You'll see something like this:  
@@ -61,11 +55,4 @@ Within the download you'll find the following directories and files, logically g
 ├── our-theme
 └── scss
 
-    └── style.scss</pre>
-
-## Creators  
->[Cati Kujawski](https://github.com/kujawsc)  
-[Noah Osterhout](https://github.com/NoahFlowa)  
-[Richie Tarkowski](https://github.com/tarkowr)  
-[Scott Peterson]()  
-[Connor Hansen](https://github.com/hansenconnor)  
+    └── style.scss</pre> 
