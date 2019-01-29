@@ -106,7 +106,7 @@ One more step before we can start building our site. In **index.html** add the f
 ```
 **NOTE** We are linking the css file (not the scss file) which will be generated after compiling our scss.  
 
-**After completing the steps above, your index.html should look something like this**
+**After completing the steps above, your index.html should look something like this:**
 ```HTML
 <!DOCTYPE html>
 <html lang="en">
@@ -162,8 +162,16 @@ This will install the firebase CLI (Command Line Interface) which we will use to
 * Navigate to the starter folder from the command line `cd /downloads/starter-folder/`  
 * Type `firebase init` then, using the arrow keys, select the 'Hosting' option and press Spacebar. Then hit Enter.  
 * Using the arrow keys, select `[create a new project]`  
-* When you are prompted to select your project directory, enter type "/" without the quotation marks. This will tell Firebase that your public facing directory is the root directory of the project. Typically, you use a folder titled 'public' or 'public_html'.  
-* Enter `N` when prompted to configure as a single page web app.  
+* When you are prompted to select your project directory, enter `/`. This will tell Firebase that your public facing directory is the root directory of the project. Typically, you use a folder titled 'public' or 'public_html'  
+* Enter `N` when prompted to configure as a single page web app  
+* Enter `N` when prompted to overwrite index.html  
+* The project is now initialized. From your web browser, open [https://console.firebase.google.com](https://console.firebase.google.com) and login using your student email.  
+* Create a new project, enter a project name, then scroll down and accept the terms and click `Create Project`  
+* From your console window, enter `firebase use --add` and select your newly created project from the list.  
+* Enter a project alias (this can be whatever you'd like)  
 
 
 ### Deployment  
+* From your console window, run `firebase deploy`. **That's it!!!**
+
+Copy and paste the hosting URL into your browser and check out your cool new site :sunglasses:
