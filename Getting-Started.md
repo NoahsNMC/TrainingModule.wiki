@@ -117,5 +117,8 @@ In the blue bar at the bottom of the editor window, click **Watch Sass**. Then, 
 ### Adding Content  
 
 ### Hosting  
+We will be using Google Firebase to deploy our website.  
+* From the command line, enter the following command: `npm install -g firebase-tools`  
+This will install the firebase CLI (Command Line Interface) which we will use to deploy our website.
 
 ### Deployment  
