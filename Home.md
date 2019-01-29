@@ -1,3 +1,9 @@
+![](https://img.shields.io/github/issues/NoahsNMC/TrainingModule.svg)
+![](https://img.shields.io/github/forks/NoahsNMC/TrainingModule.svg)
+![](https://img.shields.io/github/stars/NoahsNMC/TrainingModule.svg)
+![](https://img.shields.io/github/license/NoahsNMC/TrainingModule.svg)
+![](https://img.shields.io/twitter/url/https/github.com/NoahsNMC/TrainingModule.svg?style=social)
+
 **Welcome** to the Training Module! Within these wiki pages, you'll find everything that you need to get started with our training on Bootstrap, SASS, and Google Firebase.  
 
 Before we start, keep these few things in mind:
