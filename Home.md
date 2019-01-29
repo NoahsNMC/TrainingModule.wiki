@@ -77,7 +77,7 @@ You've reach the end of the Home page! In this page, we gave a brief overview of
 
 **So what's next**? Actually &mdash; it's up to you. If you have questions, visit our [FAQ page](https://github.com/NoahsNMC/TrainingModule/wiki/FAQ). On the other hand, if you want to walk through our tutorial on how to [Get Started](https://github.com/NoahsNMC/TrainingModule/wiki/Getting-Started), you could do that as well. 
 
-We also have a [live demo](https://cit280-training-module.firebaseapp.com/) that ilustrates the use of Bootstrap and SASS in a website. On the left side of the demo website is the rendered HTML/CSS and on the right side is the HTML code so you can see 
+We also have a [live demo](https://cit280-training-module.firebaseapp.com/) that ilustrates the use of Bootstrap and SASS in a website. On the left side of the website is the rendered HTML/CSS, while the actual HTML code behind the content is on the right side.
 
 ## Creators  
 This Training Module was created by:  
