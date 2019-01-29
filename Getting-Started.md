@@ -119,6 +119,12 @@ In the blue bar at the bottom of the editor window, click **Watch Sass**. Then, 
 ### Hosting  
 We will be using Google Firebase to deploy our website.  
 * From the command line, enter the following command: `npm install -g firebase-tools`  
-This will install the firebase CLI (Command Line Interface) which we will use to deploy our website.
+This will install the firebase CLI (Command Line Interface) which we will use to deploy our website.  
+* Navigate to the starter folder from the command line `cd /downloads/starter-folder/`  
+* Type `firebase init` then, using the arrow keys, select the 'Hosting' option and press Spacebar. Then hit Enter.  
+* Using the arrow keys, select `[create a new project]`  
+* When you are prompted to select your project directory, enter type "/" without the quotation marks. This will tell Firebase that your public facing directory is the root directory of the project. Typically, you use a folder titled 'public' or 'public_html'.  
+* Enter `N` when prompted to configure as a single page web app.  
+
 
 ### Deployment  
