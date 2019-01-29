@@ -1,1 +1,1 @@
-_The Training Module_
+_Copyright &copy; 2019, The Training Module_
