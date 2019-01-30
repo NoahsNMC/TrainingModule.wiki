@@ -48,13 +48,14 @@ Within the [Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter)
 
     └── style.scss</pre> 
 ### The Development Area
-* [Download the Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter)
-* Open Visual Studio Code ([Click Here](https://code.visualstudio.com/) to download)
-* From the toolbar, navigate to **File > Open > _(Starter Folder)_**
+* [Download the Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter).
+* Open Visual Studio Code ([Click Here](https://code.visualstudio.com/) to download).
+* From the toolbar, navigate to **File > Open > _(Starter Folder)_**.
 
-> After downloading and opening the starter folder in visual studio, we can begin installing extensions which we will use to compile our SCSS and preview our site.
+> After downloading and opening the starter folder in Visual Studio, we can begin installing extensions which we will use to compile our SCSS and preview our website.
+
 ### Adding SCSS  
-*  Open VSCode Editor and Press **Ctrl+P** **(Command+P on Mac)**, type **ext install live-sass**. Then, in the left sidebar, click on the **install** button next to the extension. This will also install the _Live Preview_ dependency extension which we will use to preview our site in a browser.  
+*  Open VSCode Editor and Press **Ctrl+P** **(Command+P on Mac)**, type **ext install live-sass**. Then, in the left sidebar, click on the **install** button that is next to the extension. This will also install the _Live Preview_ dependency extension which we will use to preview our site in a browser.  
 *  Create a folder named **.vscode** in the root of project.  
 *  Inside of the .vscode folder create a json file named **settings.json**.  
 *  Inside of the settings.json, paste the following key-value pairs:  
@@ -90,7 +91,7 @@ Within the [Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter)
     @import "/bootstrap-4.2.1/scss/bootstrap.scss";
 ```
 ### Finishing Touches
-One more step before we can start building our site. In **index.html** add the following in the `<head>` tag: 
+One more step before we can start building the website. In **index.html** add the following in the `<head>` tag: 
 ```HTML
     <!-- Compiled CSS -->
     <link rel="stylesheet" href="/css/styles.css" type="text/css" />
@@ -104,7 +105,7 @@ One more step before we can start building our site. In **index.html** add the f
     <!-- Bootstrap JS -->
     <script src="/bootstrap-4.2.1/dist/js/bootstrap.min.js"></script>
 ```
-**NOTE** We are linking the css file (not the scss file) which will be generated after compiling our scss.  
+**NOTE** We are linking the CSS file (not the SCSS file) which will be generated after compiling our SCSS.  
 
 **After completing the steps above, your index.html should look something like this:**
 ```HTML
@@ -162,14 +163,13 @@ This will install the firebase CLI (Command Line Interface) which we will use to
 * Navigate to the starter folder from the command line `cd /downloads/starter-folder/`  
 * Type `firebase init` then, using the arrow keys, select the 'Hosting' option and press Spacebar. Then hit Enter.  
 * Using the arrow keys, select `[create a new project]`  
-* When you are prompted to select your project directory, enter `/`. This will tell Firebase that your public facing directory is the root directory of the project. Typically, you use a folder titled 'public' or 'public_html'  
+* When you are prompted to select your project directory, enter `/`. This will tell Firebase that your public facing directory is the root directory of the project. Typically, you use a folder titled 'public' or 'public_html'.  
 * Enter `N` when prompted to configure as a single page web app  
 * Enter `N` when prompted to overwrite index.html  
 * The project is now initialized. From your web browser, open [https://console.firebase.google.com](https://console.firebase.google.com) and login using your student email.  
 * Create a new project, enter a project name, then scroll down and accept the terms and click `Create Project`  
 * From your console window, enter `firebase use --add` and select your newly created project from the list.  
-* Enter a project alias (this can be whatever you'd like)  
-
+* Enter a project alias (this can be whatever you'd like).  
 
 ### Deployment  
 * From your console window, run `firebase deploy`. **That's it!!!**
