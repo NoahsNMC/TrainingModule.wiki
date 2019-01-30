@@ -7,7 +7,7 @@
 **Welcome** to the Training Module! Within these wiki pages, you'll find everything that you need to get started with our training on Bootstrap, SASS, and Google Firebase.  
 
 Before we start, keep these few things in mind:
-1. Any code that we use as a reference will look like this `<p>Hello World!</p>`
+1. Any code that we use as a reference will look like this: `<p>Hello World!</p>`
 2. To use Google Firebase, you will need a Google Account.
 3. This course assumes you already have a basic understanding of Web Development (HTML, CSS, ect.)
 
@@ -40,7 +40,7 @@ There are several ways to start using Bootstrap:
 3. Use Bootstrap's CDN
 4. Download Bootstrap through a Package Manager (e.g. NuGet, NPM)
 
-Once you have access to Bootstrap in your project, applying the styles to your HTML elements is as easy as
+Once you have access to Bootstrap in your project, applying the styles to your HTML elements is as easy as:
 ```HTML 
 <div class="jumbotron">This div has Bootstrap's Jumbotron styles!</div>
 ```  
