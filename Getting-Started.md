@@ -165,7 +165,23 @@ To reference more than one class in an element, just separate the classes with a
 ```html
 <div class = "alert alert-primary"> More Text </div>
 ```  
-Now that you know how to apply Bootstrap styles to your HTML elements, the only problem is knowing which one of **thousands** of styles to choose from. Luckily for you, our [Demo Website]() can introduce you to some of these styles and help you in selecting which one to use. If you want to look through more advanced Bootstrap styles, see the [Official Documentation]().
+Now that you know how to apply Bootstrap styles to your HTML elements, the only problem is knowing which one of **thousands** of styles to choose from. Luckily for you, our [Demo Website](https://cit280-training-module.firebaseapp.com/) can introduce you to some of these styles and help you in selecting which one to use. If you want to look through more advanced Bootstrap styles, see the [Official Documentation](https://getbootstrap.com/docs/4.1/components/alerts/).  
+
+Next, if you have some Bootstrap styles that you want to override, we can use SASS to create these custom styles.  
+
+Open **styles.scss** and reference the Bootstrap class or variable that you wish to override. Then, change the value of the variable, or change properties within the class to customize it. Make sure that you type all of this **above** the Bootstrap import:
+```scss
+$red: #f44242;
+
+.container{
+    font-size: 2em;
+    color: $red;
+    padding: 100px;
+}
+
+@import '../bootstrap/scss/bootstrap.scss';
+```
+Once you've added these styles, save **styles.scss** (which should compile it to a styles.css file if you are using Watch Sass) and check out the changes in your browser. It's that easy!
 
 ### Hosting  
 We will be using Google Firebase to deploy our website.  
