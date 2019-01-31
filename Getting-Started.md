@@ -155,6 +155,17 @@ One more step before we can start building the website. In **index.html** add th
 In the blue bar at the bottom of the editor window, click **Watch Sass**. Then, click **Go Live**. Your default browser should open a window on localhost and display the website.  
 
 ### Adding Content  
+Now that your development environment is setup, you can begin building the website. In this section, we'll show you how to use Bootstrap and SASS to reduce the amount of CSS you would have to write.  
+
+To start using Bootstrap (now that you have it downloaded), you can reference its classes in your HTML:  
+```html
+<div class = "container-fluid"> Text </div>
+```   
+To reference more than one class in an element, just separate the classes with a space:  
+```html
+<div class = "alert alert-primary"> More Text </div>
+```  
+Now that you know how to apply Bootstrap styles to your HTML elements, the only problem is knowing which one of **thousands** of styles to choose from. Luckily for you, our [Demo Website]() can introduce you to some of these styles and help you in selecting which one to use. If you want to look through more advanced Bootstrap styles, see the [Official Documentation]().
 
 ### Hosting  
 We will be using Google Firebase to deploy our website.  
