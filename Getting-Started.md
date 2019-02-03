@@ -183,7 +183,8 @@ $theme-colors: (
 @import '../bootstrap/scss/bootstrap.scss';
 ```  
 > **To overwrite Bootstrap's colors:** Use `$theme-colors` to reference Bootstrap color variables, type the variable's name in quotes `"primary":`, and then assign it a new value `#282828`.  
-**To overwrite Bootstrap styles:**    
+
+> **To overwrite Bootstrap styles:**    
 
 Once you've added these styles, save **styles.scss** (which should compile it to a styles.css file if you are using Watch Sass) and check out the changes in your browser. It's that easy!
 
