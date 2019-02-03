@@ -61,12 +61,12 @@ Within the [Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter)
 *  Inside of the settings.json, paste the following key-value pairs in WORKSPACE SETTINGS:  
 ``` JSON
 {
-         "liveSassCompile.settings.formats":[
-        {
-            "format": "expanded",
-            "extensionName": ".css",
-            "savePath": "/css"
-        }
+    "liveSassCompile.settings.formats":[
+    {
+        "format": "expanded",
+        "extensionName": ".css",
+        "savePath": "/css"
+    }
    ],
    "liveSassCompile.settings.excludeList": [
       "**/node_modules/**",
