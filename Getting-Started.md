@@ -58,7 +58,7 @@ Within the [Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter)
 *  Open VSCode Editor and Press **Ctrl+P** **(Command+P on Mac)**, type **ext install live-sass**. Then, in the left sidebar, click on the **install** button that is next to the extension. This will also install the _Live Preview_ dependency extension which we will use to preview our site in a browser.  
 *  Create a folder named **.vscode** in the root of project.  
 *  Inside of the .vscode folder create a json file named **settings.json**.  
-*  Inside of the settings.json, paste the following key-value pairs in WORKSPACE SETTINGS:  
+*  Inside of the settings.json, paste the following key-value pairs in **Workspace Settings**:  
 ``` JSON
 {
     "liveSassCompile.settings.formats":[
@@ -83,7 +83,7 @@ Within the [Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter)
 }
 ```
 ### Adding Bootstrap
-* At the top of the **styles.scss** file, add the following: 
+* At the **bottom** of the **styles.scss** file, add the following: 
 ```CSS
     @import "./bootstrap-4.2.1/scss/bootstrap.scss";
 ```
