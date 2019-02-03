@@ -83,7 +83,7 @@ Within the [Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter)
 }
 ```
 ### Adding Bootstrap
-* At the **bottom** of the **styles.scss** file, add the following: 
+* At the **bottom** of **styles.scss**, add the following: 
 ```CSS
     @import "./bootstrap-4.2.1/scss/bootstrap.scss";
 ```
@@ -168,10 +168,13 @@ Next, if you have some Bootstrap styles that you want to override, we can use SA
 
 Open **styles.scss** and reference the Bootstrap class or variable that you wish to override. Then, change the value of the variable, or change properties within the class to customize it. Make sure that you type all of this **above** the Bootstrap import:
 ```scss
+//Overwrite the Bootstrap "primary" and "success" colors
 $theme-colors: (
-    "primary": #282828
+    "primary": #282828,
+    "success": #eee
 );
 
+//Overwrite the Bootstrap "container" class
 .container{
     font-size: 2em;
     padding: 100px;
