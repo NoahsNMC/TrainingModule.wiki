@@ -164,9 +164,9 @@ To reference more than one class in an element, just separate the classes with a
 ```  
 Now that you know how to apply Bootstrap styles to your HTML elements, the only problem is knowing which one of **thousands** of styles to choose from. Luckily for you, our [Demo Website](https://cit280-training-module.firebaseapp.com/) can introduce you to some of these styles and help you in selecting which one to use. If you want to look through more advanced Bootstrap styles, see the [Official Documentation](https://getbootstrap.com/docs/4.1/components/alerts/).  
 
-Next, if you have some Bootstrap styles that you want to override, we can use SASS to create these custom styles.  
+Next, if you have some Bootstrap styles/variables that you want to overwrite, we can use SASS.  
 
-Open **styles.scss** and reference the Bootstrap class or variable that you wish to override. Then, change the value of the variable, or change properties within the class to customize it. Make sure that you type all of this **above** the Bootstrap import:
+Open **styles.scss** and reference the Bootstrap class or variable that you wish to overwrite. Then, change the value of the variable, or change properties within the class to customize it. Make sure that you type all of your code **above** the Bootstrap import:
 ```scss
 //Overwrite the Bootstrap "primary" and "success" colors
 $theme-colors: (
@@ -181,7 +181,10 @@ $theme-colors: (
 }
 
 @import '../bootstrap/scss/bootstrap.scss';
-```
+```  
+> **To overwrite Bootstrap's colors:** Use `$theme-colors` to reference Bootstrap color variables, type the color variable's name in quotes `"primary":`, and then assign it a new value `#282828`.  
+**To overwrite Bootstrap styles:**    
+
 Once you've added these styles, save **styles.scss** (which should compile it to a styles.css file if you are using Watch Sass) and check out the changes in your browser. It's that easy!
 
 ### Hosting  
