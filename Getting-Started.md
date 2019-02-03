@@ -168,11 +168,12 @@ Next, if you have some Bootstrap styles that you want to override, we can use SA
 
 Open **styles.scss** and reference the Bootstrap class or variable that you wish to override. Then, change the value of the variable, or change properties within the class to customize it. Make sure that you type all of this **above** the Bootstrap import:
 ```scss
-$red: #f44242;
+$theme-colors: (
+    "primary": #282828
+);
 
 .container{
     font-size: 2em;
-    color: $red;
     padding: 100px;
 }
 
