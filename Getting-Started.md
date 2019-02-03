@@ -61,28 +61,25 @@ Within the [Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter)
 *  Inside of the settings.json, paste the following key-value pairs in WORKSPACE SETTINGS:  
 ``` JSON
 {
-     "liveSassCompile.settings.formats":[
+         "liveSassCompile.settings.formats":[
         {
             "format": "expanded",
             "extensionName": ".css",
             "savePath": "/css"
-        },
-        {
-            "extensionName": ".min.css",
-            "format": "compressed",
-            "savePath": "/dist/css"
         }
-    ],
-    "liveSassCompile.settings.excludeList": [
-       "**/node_modules/**",
-       ".vscode/**",
-       "/bootsrap-4.2.1"
-    ],
-    "liveSassCompile.settings.generateMap": true,
-    "liveSassCompile.settings.autoprefix": [
-        "> 1%",
-        "last 2 versions"
-    ]
+   ],
+   "liveSassCompile.settings.excludeList": [
+      "**/node_modules/**",
+      ".vscode/**"
+   ],
+   "liveSassCompile.settings.includeItems": [
+       "./styles.scss",
+   ],
+   "liveSassCompile.settings.generateMap": false,
+   "liveSassCompile.settings.autoprefix": [
+       "> 1%",
+       "last 2 versions"
+   ]
 }
 ```
 ### Adding Bootstrap
