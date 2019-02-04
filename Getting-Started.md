@@ -168,14 +168,14 @@ Next, if you have some Bootstrap styles/variables that you want to overwrite, we
 
 Open **styles.scss** and reference the Bootstrap class or variable that you wish to overwrite. Then, change the value of the variable, or change properties within the class to customize it. Make sure that you type all of your code **above** the Bootstrap import:
 ```scss
-//Import Bootstrap
-@import '../bootstrap/scss/bootstrap.scss';
-
 //Overwrite the Bootstrap "primary" and "success" colors
 $theme-colors: (
     "primary": #282828,
     "success": #eee
 );
+
+//Import Bootstrap
+@import '../bootstrap/scss/bootstrap.scss';
 
 //Overwrite the Bootstrap "container" class
 .container{
