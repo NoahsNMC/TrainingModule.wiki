@@ -83,7 +83,7 @@ Within the [Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter)
 }
 ```
 ### Adding Bootstrap
-* At the **bottom** of **styles.scss**, add the following: 
+* At the **top** of **styles.scss**, add the following: 
 ```CSS
     @import "./bootstrap-4.2.1/scss/bootstrap.scss";
 ```
