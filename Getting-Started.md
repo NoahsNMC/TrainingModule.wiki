@@ -102,7 +102,7 @@ Then add the following at the bottom of **index.html** before the closing `</bod
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js" integrity="sha384-wHAiFfRlMFy6i5SRaxvfOCifBUQy1xHdJ/yoi7FRNXMRBu5WHdZYu1hA6ZOblgut" crossorigin="anonymous"></script>
 
     <!-- Bootstrap JS -->
-    <script src="/bootstrap-4.2.1/dist/js/bootstrap.min.js"></script>
+    <script src="./bootstrap-4.2.1/dist/js/bootstrap.min.js"></script>
 **NOTE** We are linking the CSS file (not the SCSS file) which will be generated after compiling our SCSS.  
 ```
 
@@ -144,7 +144,7 @@ Then add the following at the bottom of **index.html** before the closing `</bod
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js" integrity="sha384-wHAiFfRlMFy6i5SRaxvfOCifBUQy1xHdJ/yoi7FRNXMRBu5WHdZYu1hA6ZOblgut" crossorigin="anonymous"></script>
 
     <!-- Bootstrap JS -->
-    <script src="/bootstrap-4.2.1/dist/js/bootstrap.min.js"></script>
+    <script src="./bootstrap-4.2.1/dist/js/bootstrap.min.js"></script>
 </body>
 </html>
 ```  
