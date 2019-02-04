@@ -190,9 +190,13 @@ $theme-colors: (
 Once you've added these styles, save **styles.scss** (which should compile it to a styles.css file if you are using Watch Sass) and check out the changes in your browser. It's that easy!
 
 ### Hosting  
-We will be using Google Firebase to deploy our website.  
-* From the command line, enter the following command: `npm install -g firebase-tools`  
+We will be using Google Firebase to deploy our website. To use Firebase, we will need to install Node.js and npm (node package manager).  
+
+**Before proceeding, [click here](https://nodejs.org/dist/v10.15.1/node-v10.15.1-x64.msi) to download and install Node.Js**  
+
+Once you have installed node, open a command prompt and enter the following `npm install -g firebase-tools`  
 This will install the firebase CLI (Command Line Interface) which we will use to deploy our website.  
+
 * Navigate to the starter folder from the command line `cd /downloads/starter-folder/`  
 * Type `firebase init` then, using the arrow keys, select the 'Hosting' option and press Spacebar. Then hit Enter.  
 * Using the arrow keys, select `[create a new project]`  
