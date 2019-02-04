@@ -92,7 +92,9 @@ One more step before we can start building the website. In **index.html** add th
 ```HTML
     <!-- Compiled CSS -->
     <link rel="stylesheet" href="/css/styles.css" type="text/css" />
-
+```
+Then add the following at the bottom of **index.html** before the closing '</body>' tag:
+```HTML
     <!-- jQuery -->
     <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
 
@@ -101,8 +103,8 @@ One more step before we can start building the website. In **index.html** add th
 
     <!-- Bootstrap JS -->
     <script src="/bootstrap-4.2.1/dist/js/bootstrap.min.js"></script>
-```
 **NOTE** We are linking the CSS file (not the SCSS file) which will be generated after compiling our SCSS.  
+```
 
 **After completing the steps above, your index.html should look something like this:**
 ```HTML
@@ -116,15 +118,6 @@ One more step before we can start building the website. In **index.html** add th
 
     <!-- Compiled CSS -->
     <link rel="stylesheet" href="/css/styles.css" type="text/css" />
-
-    <!-- jQuery -->
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-
-    <!-- Popper JS -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js" integrity="sha384-wHAiFfRlMFy6i5SRaxvfOCifBUQy1xHdJ/yoi7FRNXMRBu5WHdZYu1hA6ZOblgut" crossorigin="anonymous"></script>
-
-    <!-- Bootstrap JS -->
-    <script src="/bootstrap-4.2.1/dist/js/bootstrap.min.js"></script>
 
 </head>
 <body>
@@ -144,7 +137,14 @@ One more step before we can start building the website. In **index.html** add th
         <!-- Footer content -->
         
     </footer>
-    
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+
+    <!-- Popper JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js" integrity="sha384-wHAiFfRlMFy6i5SRaxvfOCifBUQy1xHdJ/yoi7FRNXMRBu5WHdZYu1hA6ZOblgut" crossorigin="anonymous"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="/bootstrap-4.2.1/dist/js/bootstrap.min.js"></script>
 </body>
 </html>
 ```  
