@@ -4,6 +4,8 @@ Browsers handle permissions and authentication differently.
 
 If you are on edge, refresh the authentication window if it glitches or gets stuck.
 
+Alternatively, or if refreshing the auth window does not resolve the issue, try changing your default browser. We recommend <a href="https://www.google.com/chrome/">Google Chrome<a/>.
+
 #### Q: Where can I learn more about Bootstrap/SASS? 
 We recommend visiting [Bootstrap's Website](https://getbootstrap.com/docs/4.2/getting-started/introduction/) or following a [Bootstrap Tutorial on YouTube](https://www.youtube.com/playlist?list=PL41lfR-6DnOovY0t3nBg8Zb6aqm_H70mR) to learn more about Bootstrap.
 W3Schools also has an in-depth tutorial on [Bootstrap 4](https://www.w3schools.com/bootstrap4/).  
