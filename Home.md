@@ -9,7 +9,7 @@
 **Before we start**, keep these few things in mind:
 1. Any code that we use as a reference will look like this: `<p>Hello World!</p>`
 2. To use Google Firebase, you will need a Google Account.
-3. This course assumes you already have a basic understanding of Web Development (HTML, CSS, ect.)
+3. This course assumes you already have a basic understanding of Web Development (HTML, CSS, etc.)
 
 ## Table of Contents
 * [Module Overview](#module-overview)
