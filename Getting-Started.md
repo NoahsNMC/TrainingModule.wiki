@@ -44,9 +44,7 @@ Within the [Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter)
 │   └── style.css.map
 ├── index.html
 ├── our-theme
-└── scss
-
-    └── style.scss</pre> 
+└── style.scss</pre> 
 ### The Development Area
 * [Download the Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter).
 * Open Visual Studio Code ([Click Here](https://code.visualstudio.com/) to download).
