@@ -101,8 +101,8 @@ Then add the following at the bottom of **index.html** before the closing `</bod
 
     <!-- Bootstrap JS -->
     <script src="./bootstrap-4.2.1/dist/js/bootstrap.min.js"></script>
-**NOTE** We are linking the CSS file (not the SCSS file) which will be generated after compiling our SCSS.  
 ```
+**NOTE** We are linking the CSS file (not the SCSS file) which will be generated after compiling our SCSS.  
 
 **After completing the steps above, your index.html should look something like this:**
 ```HTML
@@ -173,7 +173,7 @@ $theme-colors: (
 );
 
 //Import Bootstrap
-@import './bootstrap/scss/bootstrap.scss';
+@import './bootstrap-4.2.1/scss/bootstrap.scss';
 
 //Overwrite the Bootstrap "container" class
 .container{
@@ -196,7 +196,11 @@ Once you have installed node, open a command prompt and enter the following `npm
 This will install the firebase CLI (Command Line Interface) which we will use to deploy our website.  
 
 * Navigate to the starter folder from the command line `cd /downloads/starter-folder/`  
-* Type `firebase init` then, using the arrow keys, select the 'Hosting' option and press Spacebar. Then hit Enter.  
+* Type `firebase login` and, when prompted, login using your Google account.
+
+#### Having trouble? Some browsers handle authentication differently. [Click here](https://github.com/NoahsNMC/TrainingModule/wiki/FAQ#q-why-isnt-my-browser-authenticating) to view common issues as well as potential solutions.
+
+* After logging in, type `firebase init` then, using the arrow keys, select the 'Hosting' option and press Spacebar. Then hit Enter.  
 * Using the arrow keys, select `[create a new project]`  
 * When you are prompted to select your project directory, enter `/`. This will tell Firebase that your public facing directory is the root directory of the project. Typically, you use a folder titled 'public' or 'public_html'.  
 * Enter `N` when prompted to configure as a single page web app  
