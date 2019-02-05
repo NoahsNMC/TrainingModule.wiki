@@ -25,7 +25,7 @@ This training module will cover the basics of **Bootstrap 4, SASS CSS Precompile
 
 **Here is what to expect in this module:**  
 1. An introduction to Bootstrap, SASS, and Firebase.
-2. A tutorial on how to use each technology in website development.
+2. A demonstration on how to use each technology in website development.
 3. A final project/assessment to test your knowledge. 
 
 We also include live examples, sample code, and links to supplementary resources in this training. By the end of this module *&mdash; given that you followed our tutorials and completed the assignment &mdash;* you will have your own live, custom website that was built with Bootstrap and SASS. 
