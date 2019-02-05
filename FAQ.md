@@ -1,11 +1,16 @@
-## Frequently Asked Questions
+# Frequently Asked Questions - CIT280 Training Module
+#### Q: Why isn't my browser authenticating?
+Browsers handle permissions and authentication differently.  
 
-***Where can I learn more about Bootstrap/SASS?***  
+If you are on edge, refresh the authentication window if it glitches or gets stuck.
+
+#### Q: Where can I learn more about Bootstrap/SASS? 
 We recommend visiting [Bootstrap's Website](https://getbootstrap.com/docs/4.2/getting-started/introduction/) or following a [Bootstrap Tutorial on YouTube](https://www.youtube.com/playlist?list=PL41lfR-6DnOovY0t3nBg8Zb6aqm_H70mR) to learn more about Bootstrap.
 W3Schools also has an in-depth tutorial on [Bootstrap 4](https://www.w3schools.com/bootstrap4/).  
+
 To learn more about SASS, we recommend looking through the [Official SASS Documentation](http://sass-lang.com/documentation/file.SASS_REFERENCE.html) or going through a tutorial at [Tutorialspoint](https://www.tutorialspoint.com/sass/index.htm).
 
-***How to install Bootstrap through a CDN? Locally?***  
+#### Q: How can I install Bootstrap through a CDN? Locally?  
 Instead of downloading all of Bootstrap's source code or minified files, they offer a CDN option, which provides instant access to Bootstrap's styles without all of the work. In order to use Bootstrap's CDN, all you have to do is add this HTML code to the ```<head>``` of you website:  
 ```html
 <!-- Latest compiled and minified CSS -->
@@ -18,7 +23,7 @@ Instead of downloading all of Bootstrap's source code or minified files, they of
 <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
 ```
 
-***Once Firebase is hosting my website, how do I make changes?***  
+#### Q: Once Firebase is hosting my website, how do I make changes?
 All you have to do is re-deploy the firebase app in the root directory with ```firebase deploy```.
 
 
