@@ -1,4 +1,10 @@
 # Frequently Asked Questions - CIT280 Training Module
+
+#### Q: How can I override Bootstrap variables?
+Bootstrap has a [theming page](https://getbootstrap.com/docs/4.2/getting-started/theming/) on their website that explains this process in detail.
+
+You may also [view the _variables.scss file](https://github.com/twbs/bootstrap-sass/blob/master/assets/stylesheets/bootstrap/_variables.scss) included inside of Bootstrap's source files that contains all of the variables which may be overridden. 
+
 #### Q: Why isn't my browser authenticating?
 Browsers handle permissions and authentication differently.  
 
