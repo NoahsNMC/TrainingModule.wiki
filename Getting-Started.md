@@ -83,7 +83,7 @@ Within the [Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter)
 }
 ```
 ### Adding Bootstrap
-* At the **top** of **styles.scss**, add the following: 
+* After the `/* Import Bootstrap */` comment in **styles.scss**, add the following: 
 ```CSS
     @import "./bootstrap-4.2.1/scss/bootstrap.scss";
 ```
@@ -175,7 +175,7 @@ $theme-colors: (
 );
 
 //Import Bootstrap
-@import '../bootstrap/scss/bootstrap.scss';
+@import './bootstrap/scss/bootstrap.scss';
 
 //Overwrite the Bootstrap "container" class
 .container{
@@ -183,9 +183,9 @@ $theme-colors: (
     padding: 100px;
 }
 ```  
-> **To overwrite Bootstrap's colors:** Use `$theme-colors` to reference Bootstrap color variables, type the variable's name in quotes `"primary":`, and then assign it a new value `#282828`.  
+> **To overwrite Bootstrap's colors:** Use `$theme-colors` to reference Bootstrap color variables, type the variable's name in quotes `"primary":`, and then assign it a new value `#282828`. **This Sass code must be above the Bootstrap import.** 
 
-> **To overwrite Bootstrap styles:**    
+> **To overwrite Bootstrap styles:** Reference the Bootstrap class `.container` and assign one or more of its properties `font-size:` a new value `2em`. **This Sass code must be below the Bootstrap import.**   
 
 Once you've added these styles, save **styles.scss** (which should compile it to a styles.css file if you are using Watch Sass) and check out the changes in your browser. It's that easy!
 
