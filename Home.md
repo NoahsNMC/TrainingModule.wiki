@@ -30,6 +30,13 @@ This training module will cover the basics of **Bootstrap 4, SASS CSS Precompile
 
 We also include live examples, sample code, and links to supplementary resources in this training. By the end of this module *&mdash; given that you followed our tutorials and completed the assignment &mdash;* you will have your own live, custom website that was built with Bootstrap and SASS. 
 
+**Our Five Learning Objectives are:**
+1. Students will demonstrate an understanding of Sass.
+2. Students will demonstrate an understanding of Bootstrap.
+3. Students will setup a local development environment.
+4. Students will create a SPA using HTML, Sass, and Bootstrap.
+5. Students will deploy a SPA using Google Firebase.
+
 ## Introduction to Bootstrap
 
 **Bootstrap** is a front-end framework for building **responsive** and **mobile** websites. It contains precompiled style sheets with thousands of CSS styles for HTML elements.
@@ -77,7 +84,7 @@ You've reach the end of the Home page! In this page, we gave a brief overview of
 
 **So what's next**? Actually &mdash; it's up to you. If you have questions, visit our [FAQ page](https://github.com/NoahsNMC/TrainingModule/wiki/FAQ). On the other hand, if you want to walk through our tutorial on how to [Get Started](https://github.com/NoahsNMC/TrainingModule/wiki/Getting-Started), you could do that as well. 
 
-We also have a [Live Demo](https://cit280-training-module.firebaseapp.com/) that illustrates the use of Bootstrap and SASS in a website. On the left side of the website is the rendered HTML/CSS, while the actual HTML code behind the content is on the right side. Additionally, if you click the **Our-Theme** tab, you can see a Bootstrap template that we deployed to show how much of an impact Bootstrap can make in web design.
+We also have a [Live Demo](https://cit280-training-module.firebaseapp.com/) that illustrates the use of Bootstrap and SASS in a website. If you click the **Our-Theme** tab, you can see a live Bootstrap template that demonstrates what Bootstrap is capable of in web design.
 
 ## Creators  
 This Training Module was created by:  
