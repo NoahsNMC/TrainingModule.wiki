@@ -9,6 +9,7 @@ Follow the instructions below to get up and running quickly.
 * [Adding Content](#adding-content)  
 * [Hosting](#hosting)  
 * [Deployment](#deployment)  
+* [Lab/Assessment](#labassessment)
 ### What's Included  
 Within the [Starter Folder](https://github.com/NoahsNMC/Training-Module-Starter) you'll find the following directories and files, logically grouping common assets and providing both compiled and minified variations. You'll see something like this:  
 <pre>TrainingModule-master
