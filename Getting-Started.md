@@ -214,3 +214,6 @@ This will install the firebase CLI (Command Line Interface) which we will use to
 * From your console window, run `firebase deploy`. **That's it!!!**
 
 Copy and paste the hosting URL into your browser and check out your cool new site :sunglasses:
+
+### Lab/Assessment
+Now that you know how to build and deploy a website, we have a short assessment for you! You can start from scratch or use the website that you just created. All that we are looking for is that you can apply several Bootstrap styles, override some variables and styles in Sass, and then deploy to Firebase. For specific instruction, look at our [rubric](https://docs.google.com/document/d/1uVpfsP_VH8ZpROUdTDr5NxLI5dWEg0q-luJeknJ2YtQ/edit?usp=sharing).
