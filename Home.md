@@ -8,12 +8,11 @@
 
 Within these wiki pages, you'll find everything that you need to get started with our training on Bootstrap, SASS, and Google Firebase.
 
-### [A video tutorial](https://youtu.be/bbPhHLjUYe0) is also available.  
-
-**Before we start**, keep these few things in mind:
+### **Before we start**, keep these few things in mind:
 1. Any code that we use as a reference will look like this: `<p>Hello World!</p>`
 2. To use Google Firebase, you will need a Google Account.
 3. This course assumes you already have a basic understanding of Web Development (HTML, CSS, etc.)
+4. [A video tutorial](https://youtu.be/bbPhHLjUYe0) is also available.  
 
 ## Table of Contents
 * [Module Overview](#module-overview)
