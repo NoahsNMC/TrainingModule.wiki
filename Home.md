@@ -4,7 +4,11 @@
 ![](https://img.shields.io/github/license/NoahsNMC/TrainingModule.svg)
 ![](https://img.shields.io/twitter/url/https/github.com/NoahsNMC/TrainingModule.svg?style=social)
 
-**Welcome** to the Training Module! Within these wiki pages, you'll find everything that you need to get started with our training on Bootstrap, SASS, and Google Firebase. There is also a video tutorial is also [available here](https://youtu.be/bbPhHLjUYe0).  
+## **Welcome** to the Training Module!
+
+Within these wiki pages, you'll find everything that you need to get started with our training on Bootstrap, SASS, and Google Firebase.
+
+### [A video tutorial](https://youtu.be/bbPhHLjUYe0) is also available.  
 
 **Before we start**, keep these few things in mind:
 1. Any code that we use as a reference will look like this: `<p>Hello World!</p>`
